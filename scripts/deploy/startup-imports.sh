@@ -19,6 +19,9 @@ run scripts-dist/colleges-import.cjs usnews-2027-next --only-done
 run scripts-dist/colleges-import.cjs strong-cs-2026
 run scripts-dist/colleges-import.cjs residency-publics
 run scripts-dist/colleges-import.cjs tuition-backfill
+# Big state universities (Dec 2026). Partial colleges stay out until reviewed;
+# drop --only-done to bring in the ones that are still scorable.
+run scripts-dist/colleges-import.cjs state-publics-2026 --only-done
 
 # 2. Program ranks (every file in data/rankings), then CS admit rates. Both need the
 #    colleges above to exist.

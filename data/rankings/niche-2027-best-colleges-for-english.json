@@ -533,6 +533,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 110583,
+      "name": "California State University-Long Beach",
+      "rank": 113,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 216597,
       "name": "Villanova University",
       "rank": 116,
@@ -645,6 +652,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 100663,
+      "name": "University of Alabama at Birmingham",
+      "rank": 154,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 122436,
       "name": "University of San Diego",
       "rank": 156,
@@ -659,6 +673,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 190567,
+      "name": "CUNY City College",
+      "rank": 166,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 221759,
       "name": "University of Tennessee",
       "rank": 167,
@@ -669,6 +690,20 @@
       "ipedsUnitId": 214777,
       "name": "Pennsylvania State University",
       "rank": 171,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 126562,
+      "name": "University of Colorado Denver/Anschutz Medical Campus",
+      "rank": 177,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 133650,
+      "name": "Florida Agricultural and Mechanical University",
+      "rank": 179,
       "tie": false,
       "band": null
     },
@@ -697,6 +732,13 @@
       "ipedsUnitId": 129242,
       "name": "Fairfield University",
       "rank": 190,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 187985,
+      "name": "University of New Mexico",
+      "rank": 197,
       "tie": false,
       "band": null
     },

@@ -456,6 +456,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 122409,
+      "name": "San Diego State University",
+      "rank": 69,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 164465,
       "name": "Amherst College",
       "rank": 70,
@@ -463,9 +470,23 @@
       "band": null
     },
     {
+      "ipedsUnitId": 207388,
+      "name": "Oklahoma State University-Main Campus",
+      "rank": 74,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 233921,
       "name": "Virginia Polytechnic Institute and State University",
       "rank": 75,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 100663,
+      "name": "University of Alabama at Birmingham",
+      "rank": 77,
       "tie": false,
       "band": null
     },
@@ -529,6 +550,13 @@
       "ipedsUnitId": 234207,
       "name": "Washington and Lee University",
       "rank": 91,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 176080,
+      "name": "Mississippi State University",
+      "rank": 92,
       "tie": false,
       "band": null
     },
@@ -638,6 +666,27 @@
       "band": null
     },
     {
+      "ipedsUnitId": 157289,
+      "name": "University of Louisville",
+      "rank": 118,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 199148,
+      "name": "University of North Carolina at Greensboro",
+      "rank": 120,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 110583,
+      "name": "California State University-Long Beach",
+      "rank": 121,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 196088,
       "name": "University at Buffalo",
       "rank": 123,
@@ -701,9 +750,23 @@
       "band": null
     },
     {
+      "ipedsUnitId": 185590,
+      "name": "Montclair State University",
+      "rank": 143,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 191515,
       "name": "Hamilton College",
       "rank": 146,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 100751,
+      "name": "The University of Alabama",
+      "rank": 148,
       "tie": false,
       "band": null
     },
@@ -722,9 +785,65 @@
       "band": null
     },
     {
+      "ipedsUnitId": 220862,
+      "name": "University of Memphis",
+      "rank": 153,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 184782,
+      "name": "Rowan University",
+      "rank": 155,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 138354,
+      "name": "University of West Florida",
+      "rank": 157,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 227216,
+      "name": "University of North Texas",
+      "rank": 160,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 126818,
+      "name": "Colorado State University-Fort Collins",
+      "rank": 163,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 172644,
+      "name": "Wayne State University",
+      "rank": 164,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 153384,
       "name": "Grinnell College",
       "rank": 165,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 229027,
+      "name": "The University of Texas at San Antonio",
+      "rank": 168,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 122755,
+      "name": "San Jose State University",
+      "rank": 169,
       "tie": false,
       "band": null
     },
@@ -743,6 +862,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 126562,
+      "name": "University of Colorado Denver/Anschutz Medical Campus",
+      "rank": 172,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 139940,
       "name": "Georgia State University",
       "rank": 176,
@@ -757,9 +883,37 @@
       "band": null
     },
     {
+      "ipedsUnitId": 182290,
+      "name": "University of Nevada, Reno",
+      "rank": 178,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 196097,
       "name": "Stony Brook University",
       "rank": 179,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 178402,
+      "name": "University of Missouri-Kansas City",
+      "rank": 180,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 227368,
+      "name": "The University of Texas Rio Grande Valley",
+      "rank": 185,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 110565,
+      "name": "California State University-Fullerton",
+      "rank": 188,
       "tie": false,
       "band": null
     },
@@ -774,6 +928,34 @@
       "ipedsUnitId": 239105,
       "name": "Marquette University",
       "rank": 192,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 228459,
+      "name": "Texas State University",
+      "rank": 193,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 155399,
+      "name": "Kansas State University",
+      "rank": 195,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 240727,
+      "name": "University of Wyoming",
+      "rank": 197,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 102094,
+      "name": "University of South Alabama",
+      "rank": 199,
       "tie": false,
       "band": null
     },

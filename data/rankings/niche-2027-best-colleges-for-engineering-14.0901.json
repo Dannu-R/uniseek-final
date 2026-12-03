@@ -421,6 +421,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 176080,
+      "name": "Mississippi State University",
+      "rank": 75,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 174066,
       "name": "University of Minnesota-Twin Cities",
       "rank": 76,
@@ -431,6 +438,13 @@
       "ipedsUnitId": 139959,
       "name": "University of Georgia",
       "rank": 79,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 100706,
+      "name": "University of Alabama in Huntsville",
+      "rank": 80,
       "tie": false,
       "band": null
     },
@@ -456,6 +470,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 100751,
+      "name": "The University of Alabama",
+      "rank": 86,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 166629,
       "name": "University of Massachusetts Amherst",
       "rank": 87,
@@ -466,6 +487,13 @@
       "ipedsUnitId": 126614,
       "name": "University of Colorado Boulder",
       "rank": 88,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 207388,
+      "name": "Oklahoma State University-Main Campus",
+      "rank": 90,
       "tie": false,
       "band": null
     },
@@ -498,6 +526,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 155399,
+      "name": "Kansas State University",
+      "rank": 98,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 195003,
       "name": "Rochester Institute of Technology",
       "rank": 100,
@@ -522,6 +557,13 @@
       "ipedsUnitId": 112260,
       "name": "Claremont McKenna College",
       "rank": 103,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 100663,
+      "name": "University of Alabama at Birmingham",
+      "rank": 105,
       "tie": false,
       "band": null
     },
@@ -554,9 +596,51 @@
       "band": null
     },
     {
+      "ipedsUnitId": 230728,
+      "name": "Utah State University",
+      "rank": 114,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 188030,
+      "name": "New Mexico State University",
+      "rank": 115,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 126818,
+      "name": "Colorado State University-Fort Collins",
+      "rank": 116,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 106397,
+      "name": "University of Arkansas",
+      "rank": 117,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 216287,
       "name": "Swarthmore College",
       "rank": 118,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 182290,
+      "name": "University of Nevada, Reno",
+      "rank": 119,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 238032,
+      "name": "West Virginia University",
+      "rank": 120,
       "tie": false,
       "band": null
     },
@@ -568,9 +652,37 @@
       "band": null
     },
     {
+      "ipedsUnitId": 102094,
+      "name": "University of South Alabama",
+      "rank": 124,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 196079,
       "name": "Binghamton University",
       "rank": 126,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 180461,
+      "name": "Montana State University",
+      "rank": 127,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 160658,
+      "name": "University of Louisiana at Lafayette",
+      "rank": 128,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 221847,
+      "name": "Tennessee Technological University",
+      "rank": 129,
       "tie": false,
       "band": null
     },
@@ -585,6 +697,13 @@
       "ipedsUnitId": 195030,
       "name": "University of Rochester",
       "rank": 136,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 227368,
+      "name": "The University of Texas Rio Grande Valley",
+      "rank": 137,
       "tie": false,
       "band": null
     },
@@ -610,9 +729,86 @@
       "band": null
     },
     {
+      "ipedsUnitId": 229027,
+      "name": "The University of Texas at San Antonio",
+      "rank": 145,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 172644,
+      "name": "Wayne State University",
+      "rank": 147,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 178396,
       "name": "University of Missouri",
       "rank": 148,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 161253,
+      "name": "University of Maine",
+      "rank": 149,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 159647,
+      "name": "Louisiana Tech University",
+      "rank": 150,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 157289,
+      "name": "University of Louisville",
+      "rank": 152,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 156125,
+      "name": "Wichita State University",
+      "rank": 155,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 142285,
+      "name": "University of Idaho",
+      "rank": 160,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 200280,
+      "name": "University of North Dakota",
+      "rank": 161,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 126562,
+      "name": "University of Colorado Denver/Anschutz Medical Campus",
+      "rank": 162,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 228796,
+      "name": "The University of Texas at El Paso",
+      "rank": 164,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 176017,
+      "name": "University of Mississippi",
+      "rank": 165,
       "tie": false,
       "band": null
     },
@@ -631,6 +827,20 @@
       "band": null
     },
     {
+      "ipedsUnitId": 240727,
+      "name": "University of Wyoming",
+      "rank": 168,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 200332,
+      "name": "North Dakota State University-Main Campus",
+      "rank": 169,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 199847,
       "name": "Wake Forest University",
       "rank": 170,
@@ -638,9 +848,23 @@
       "band": null
     },
     {
+      "ipedsUnitId": 133650,
+      "name": "Florida Agricultural and Mechanical University",
+      "rank": 172,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 196097,
       "name": "Stony Brook University",
       "rank": 174,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 122755,
+      "name": "San Jose State University",
+      "rank": 177,
       "tie": false,
       "band": null
     },
@@ -659,6 +883,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 204857,
+      "name": "Ohio University-Main Campus",
+      "rank": 182,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 196413,
       "name": "Syracuse University",
       "rank": 183,
@@ -673,6 +904,27 @@
       "band": null
     },
     {
+      "ipedsUnitId": 227216,
+      "name": "University of North Texas",
+      "rank": 189,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 122409,
+      "name": "San Diego State University",
+      "rank": 190,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 200800,
+      "name": "The University of Akron Main Campus",
+      "rank": 193,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 110714,
       "name": "University of California, Santa Cruz",
       "rank": 196,
@@ -683,6 +935,13 @@
       "ipedsUnitId": 183044,
       "name": "University of New Hampshire",
       "rank": 198,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 110583,
+      "name": "California State University-Long Beach",
+      "rank": 199,
       "tie": false,
       "band": null
     },

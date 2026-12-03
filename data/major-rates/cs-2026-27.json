@@ -15,6 +15,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 197869,
+      "name": "Appalachian State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "First-year admission is to the university through one rolling Common App application (decision in 2-4 weeks); CDS C7 factors are university-wide and the CS department's undergraduate program page lists no separate admission to the major. No CS-specific selection at entry found. Overall rate = CDS 2025-26 C1 20,827/22,184.",
+      "url": "https://www.appstate.edu/undergrad-deadlines/",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 104151,
       "name": "Arizona State University",
       "admissionUnit": "MAJOR",
@@ -34,6 +45,28 @@
       "directAdmit": false,
       "basis": "Auburn states that students accepted by the university are also accepted into the Samuel Ginn College of Engineering pre-engineering program (incl. pre-CS); no separate CS selection at entry. Students advance to the CS major later after completing pre-engineering requirements.",
       "url": "https://bulletin.auburn.edu/undergraduate/samuelginncollegeofengineering/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 482149,
+      "name": "Augusta University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "Freshman admission is to the university on one set of requirements (recalculated RHSC GPA 3.00 minimum; SAT RW 480/M 440, ACT 17/17 or CLT minimums); the freshman admissions page names no program-level selection. No CS-specific selection at entry found. Overall rate = IPEDS Fall 2024 5,194/6,011 (no CDS published).",
+      "url": "https://www.augusta.edu/admissions/freshman.php",
+      "year": "Fall 2024"
+    },
+    {
+      "ipedsUnitId": 150136,
+      "name": "Ball State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "All first-years complete the same Ball State application (admissions apply-now page); the CS department's major page and Admissions page send applicants to the university application ('APPLY NOW') and list no separate CS application, cap or criteria (students take 11 core courses in the first two years). No CS-specific selection at entry, so the CS rate is the overall rate (CDS 2025-26 C1: 0.8625). admissionUnit left null because I did not confirm that no other program selects at entry.",
+      "url": "https://www.bsu.edu/academics/collegesanddepartments/computer-science/academic-programs/majors/computer-science",
       "year": null
     },
     {
@@ -70,6 +103,17 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 142115,
+      "name": "Boise State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "No CS-specific selection at first-year entry: the Computer Science department's future-students and degrees pages direct applicants only to the general Boise State undergraduate admission application ('After admission: contact the Computer Science Department ... to request advising'); no cap, GPA gate or separate CS application is described.",
+      "url": "https://www.boisestate.edu/coen-cs/future-students/",
+      "year": null
+    },
+    {
       "ipedsUnitId": 164924,
       "name": "Boston College",
       "admissionUnit": "UNIVERSITY",
@@ -101,6 +145,17 @@
       "basis": "Liberal arts college; all first-years admitted to the college and declare majors (incl. Computer Science) later, no CS-specific selection or cap at entry.",
       "url": "https://www.bowdoin.edu/computer-science/",
       "year": null
+    },
+    {
+      "ipedsUnitId": 201441,
+      "name": "Bowling Green State University-Main Campus",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Computer Science/Software Engineering direct admission for freshmen requires one of: SAT Math 550, ACT Math 22, MATH 1220 (College Algebra) with C or better, or high grades in high school math. Admitted BGSU students who do not meet it are placed in Pre-Computer Science/Software Engineering and move into the department after completing MATH 1220 with a C or better. So the gate is a math threshold with a post-enrollment pathway, not a CS-specific denial at first-year admission; the overall rate applies (Fall 2025 C1 17,836/21,938 = 0.813). No CS-specific counts published.",
+      "url": "https://www.bgsu.edu/admissions/apply-now/freshmen/application-instructions.html",
+      "year": "Fall 2025"
     },
     {
       "ipedsUnitId": 165015,
@@ -147,6 +202,39 @@
       "year": null
     },
     {
+      "ipedsUnitId": 110565,
+      "name": "California State University-Fullerton",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.65,
+      "directAdmit": true,
+      "basis": "All CSUF undergraduate programs are impacted for 2027-28 (CSU impaction page), so first-years are admitted by major; CSUF publishes no CS applicant/admit counts on pages found. Overall Fall 2025 C1 rate is 0.881 (48,716/55,289). Argument: CS is one of CSUF's largest, highest-demand majors (519 CS bachelor's in IPEDS); at peer SJSU (same CSU by-major ranking) CS's cutoff is among the top 8 of 131 majors, so CS should sit below the campus rate, but CSUF's very high overall rate bounds the gap. Estimate ~0.65 (plausible 0.50-0.80). Rejected: overall rate.",
+      "url": "https://www.calstate.edu/attend/degrees-certificates-credentials/Pages/impacted-degrees.aspx",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 110583,
+      "name": "California State University-Long Beach",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.3,
+      "directAdmit": true,
+      "basis": "All CSULB undergraduate programs are impacted for 2027-28 (CSU impaction page), so first-years are admitted by major; CSULB publishes no CS applicant/admit counts on pages found (IR dashboards are interactive, not readable here). Overall Fall 2025 C1 rate is 0.454 (40,105/88,276). Argument: CS is a large, high-demand College of Engineering major (357 CS bachelor's in IPEDS); at peer SJSU (same CSU by-major ranking) CS's cutoff is among the top 8 of 131 majors, so CS runs well below the campus rate. Estimate ~0.30 (plausible 0.20-0.40). Rejected: overall rate.",
+      "url": "https://www.calstate.edu/attend/degrees-certificates-credentials/Pages/impacted-degrees.aspx",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 110592,
+      "name": "California State University-Los Angeles",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "CSU 2027-28 impaction database (Los Angeles, first-time freshmen): 'No campus impaction at the first-time freshmen level. Open to all CSU-eligible applicants.' Only Nursing (pre-licensure) is listed as impacted; Computer Science is not, so first-years who list CS are admitted on the same CSU eligibility criteria as everyone else, directly into the major they apply to. CS rate = overall rate.",
+      "url": "https://www.calstate.edu/attend/degrees-certificates-credentials/Pages/impacted-degrees.aspx",
+      "year": "Fall 2027"
+    },
+    {
       "ipedsUnitId": 173258,
       "name": "Carleton College",
       "admissionUnit": "UNIVERSITY",
@@ -177,6 +265,17 @@
       "directAdmit": false,
       "basis": "CWRU admits first-years to the university (single undergraduate admission); students may indicate interest but can declare or change into Computer Science (BS/BA) at any time with no CS-specific cap or selection at entry. CS rate equals overall rate.",
       "url": "https://case.edu/admission/academics/computer-science",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 169248,
+      "name": "Central Michigan University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific selection at first-year entry found. CMU's apply page describes a single rolling university admission (GPA/curriculum, no essay, test-optional) with no program-specific selective admission, and the Computer Science program page lists no admission requirement or cap. CS rate = overall rate (CDS 2025-26 C1 20,289/22,287 = 0.9104).",
+      "url": "https://www.cmich.edu/program/computer-science",
       "year": null
     },
     {
@@ -213,6 +312,17 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 202134,
+      "name": "Cleveland State University",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.91,
+      "directAdmit": null,
+      "basis": "Structural argument, no published CS counts or current CDS: CSU admits first-years on fixed thresholds (2.3 HS GPA + core courses), and each college has 'specific guidelines for direct entry'; students who miss a college's guidelines are still admitted to the university as pre-admission to that college or University Studies, and the catalog lists Engineering as needing an additional application. No cap or CS-specific selection was found, so the CS applicant's admission chance is estimated at the overall College Navigator Fall 2024 rate (91%). Not verified on the catalog that the CS BS sits in the Washkewicz College of Engineering; directAdmit left null for that reason.",
+      "url": "https://catalog.csuohio.edu/content.php?catoid=46&navoid=3911",
+      "year": "Fall 2024"
+    },
+    {
       "ipedsUnitId": 190099,
       "name": "Colgate University",
       "admissionUnit": "UNIVERSITY",
@@ -246,6 +356,17 @@
       "year": "Fall 2024"
     },
     {
+      "ipedsUnitId": 126818,
+      "name": "Colorado State University-Fort Collins",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.8,
+      "directAdmit": true,
+      "basis": "Structural argument; no CS counts published. CSU overall first-year rate is 0.886 (CDS FY2026 C1: 34,004/38,365). Computer Science is on CSU's competitive-majors list: applicants are reviewed for university admission first, then for the major's extra requirements (higher GPA/coursework) and capacity; those who miss are still admitted to CSU but placed in an alternate major or Exploratory Studies. So the CS-direct rate is below the overall rate. Assumed a moderate discount to ~0.80 (plausible range 0.65-0.88). One WebSearch found no CS applicant/admit counts.",
+      "url": "https://admissions.colostate.edu/apply/competitive-majors/",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 190150,
       "name": "Columbia University in the City of New York",
       "admissionUnit": "UNIVERSITY",
@@ -277,6 +398,17 @@
       "basis": "CS (BS/BA) sits in the Department of Computer Science, Design & Journalism within the College of Arts and Sciences, the broad college most students enter; no CS-specific selection or cap at entry, so the CS rate is the overall rate.",
       "url": "https://www.creighton.edu/academics/programs/computer-science",
       "year": null
+    },
+    {
+      "ipedsUnitId": 190567,
+      "name": "CUNY City College",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.45,
+      "directAdmit": true,
+      "basis": "Structural argument; CCNY publishes no CS or Grove School applicant/admit counts (CDS C1 has no by-school breakout). Overall first-year rate 0.600 (CDS 2024-25 C1: 20,630/34,398). Freshmen enter CS through the Grove School of Engineering, which requires an 85%+ overall high-school average, 4 years of math incl. pre-calculus at 80%+, and physics and chemistry at 80%+, stricter than general CCNY admission (GPA-centred, C7 GPA 'very important'). Assumed a moderate discount to ~0.45 (plausible range 0.35-0.55).",
+      "url": "https://www.ccny.cuny.edu/engineering/admissions",
+      "year": "Fall 2024"
     },
     {
       "ipedsUnitId": 182670,
@@ -323,6 +455,39 @@
       "year": null
     },
     {
+      "ipedsUnitId": 198464,
+      "name": "East Carolina University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Freshmen apply to ECU (the freshman application page has no major/college selection). The CS department's BS page sets only a placement condition for first-years: they must be eligible for MATH 1065 as determined by the Department of Mathematics; the 2.5 GPA rule applies to internal change-of-major, transfer and second-degree students. No CS-specific selection at first-year entry, so the overall rate applies.",
+      "url": "https://cet.ecu.edu/csci/bs-in-computer-science/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 220075,
+      "name": "East Tennessee State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "ETSU's B.S. in Computer Science page and Department of Computing page list no first-year entry requirement beyond university admission (only the Cybersecurity and Modern Networks concentration admits students later, after foundation courses). The freshman admissions page says some unnamed programs require test scores for program admission, so the overall admission unit is left null, but no CS-specific selection at entry was found.",
+      "url": "https://www.etsu.edu/cbat/computing/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 169798,
+      "name": "Eastern Michigan University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "First-years apply to Eastern Michigan University under one university-wide standard (2.0+ HS GPA minimum; tests required only below 2.5 GPA) per the first-year requirements page; the Computer Science (Applied) BS catalog page lists only course requirements (COSC 111 placement prerequisites) and no admission-to-major application, cap or GPA gate. No CS-specific selection at entry, so the CS rate is the overall rate (CDS 2025-26 C1: 0.7772). admissionUnit left null because I did not confirm that no other program selects at entry.",
+      "url": "https://catalog.emich.edu/preview_program.php?catoid=41&poid=17870",
+      "year": null
+    },
+    {
       "ipedsUnitId": 198516,
       "name": "Elon University",
       "admissionUnit": "UNIVERSITY",
@@ -353,6 +518,28 @@
       "directAdmit": true,
       "basis": "Fairfield uses one holistic university admission; applicants indicate an intended school/major (CS is in the School of Engineering and Computing) but no separate CS/engineering admit rate or cap is published. CS rate = overall rate.",
       "url": "https://www.fairfield.edu/academics/majors-and-minors/computer-science/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 133650,
+      "name": "Florida Agricultural and Mechanical University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "FAMU's freshman admissions page describes a single university-wide review (one admitted-student profile, one set of deadlines) with no program-specific selection for computer science, so the overall rate is used. Not fully verified: the catalog (catalog.famu.edu) returned 403 and the CS program sheet did not load; a search snippet of FAMU's transfer sheet describes the CS BS as not limited access. Treat as provisional U.",
+      "url": "https://admissions.famu.edu/student-types/freshman.php",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 133669,
+      "name": "Florida Atlantic University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "FAU reviews each freshman for 'the term and program for which they qualify', but publishes no CS-specific cap or counts. Its admissions-decisions page routes Science/Engineering/CS applicants who need more math into the summer STEM Bridge program (they keep the CS major if they earn C or better and a 2.0 GPA) instead of denying the major, so no evidence of CS selection beyond university admission; the overall rate is used. FAU is MAJOR overall because Freshman Direct Admit Nursing selects at entry. No CS admit counts found; not estimated.",
+      "url": "https://www.fau.edu/admissions/freshmen/admissions-decisions/",
       "year": null
     },
     {
@@ -419,6 +606,17 @@
       "directAdmit": true,
       "basis": "Georgia Tech College of Computing 2025 enrollment roundup: 1,547 first-year admits / 13,711 applications for CS and Computational Media combined = 0.1128 (Summer/Fall 2025 entry). Figure combines CS with CM; GT does not publish a CS-only rate.",
       "url": "https://www.cc.gatech.edu/news/2025-enrollment-roundup-undergraduate-enrollment-computing-remains-popular",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 139931,
+      "name": "Georgia Southern University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "First-year admission is to the university on one set of minimums (HS GPA 2.5+, SAT RW 480/M 440 or ACT 17/17; University College pathway at GPA 2.0). The BS Computer Science page sends applicants to the general first-year application; no CS or college-level selection at entry found. Overall rate = CDS 2025-26 C1 20,340/29,265.",
+      "url": "https://www.georgiasouthern.edu/degrees/bs-in-computer-science",
       "year": "Fall 2025"
     },
     {
@@ -510,6 +708,28 @@
       "year": "Fall 2023"
     },
     {
+      "ipedsUnitId": 145813,
+      "name": "Illinois State University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "First-years choose an intended major on the application (https://illinoisstate.edu/apply/preparation/). ISU says the priority deadline gives best consideration for 'competitive majors or those with limited enrollment capacity' but names none; the CS major page (https://illinoisstate.edu/academics/computer-science-general/) and catalog overview (ITCOMPSCBS) state no CS-specific admission criteria, and CDS 2025-26 C6 does not mark selective admission to some programs. No CS-specific selection found, so the overall rate applies. Low confidence: CS could be one of the unnamed limited-capacity majors.",
+      "url": "https://illinoisstate.edu/academics/computer-science-general/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 151324,
+      "name": "Indiana State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "First-years apply to Indiana State University (freshman admissions page; test-blind, GPA-based). The Computer Science BS program page (concentrations: Computing Science, Data Science, Information Science) describes no separate application, cap or entry criteria. No CS-specific selection at entry found, so the CS rate is the overall rate (CDS 2025-26 C1: 0.9157). admissionUnit left null: ISU policy notes some programs have higher standards, and I did not check which.",
+      "url": "https://www.indianastate.edu/academics/academic-program-finder/computer-science-bs",
+      "year": null
+    },
+    {
       "ipedsUnitId": 151351,
       "name": "Indiana University Bloomington",
       "admissionUnit": "UNIVERSITY",
@@ -521,6 +741,28 @@
       "year": null
     },
     {
+      "ipedsUnitId": 213020,
+      "name": "Indiana University of Pennsylvania",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific selection found at first-year entry: IUP's first-year pages list one set of requirements and say 'ACT/SAT scores are not required for admission to any major at IUP'; only Nursing publishes extra first-year criteria (3.25 GPA). The CS catalog page gives no entry gate. Overall CDS 2025-26 C1 rate 7,273/7,951 = 0.915. admissionUnit is MAJOR because of Nursing.",
+      "url": "https://www.iup.edu/admissions/undergraduate/apply-next-steps/index.html",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 151111,
+      "name": "Indiana University-Indianapolis",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.66,
+      "directAdmit": true,
+      "basis": "First-years who list a Luddy major are directly admitted to the Luddy School (home of the CS BS) if they meet its criterion: 'Anyone with a 3.0 or above GPA will be directly admitted to Luddy Indianapolis'; others are admitted to IU Indianapolis' University College and certify into Luddy later (2.5 GPA, 12 credits, C- in CSCI-C 200). No CS/Luddy admit counts are published. Argument: overall admit rate 0.7804 (CDS 2025 C1: 12,846/16,460); CDS C11 shows 14.5% of enrolled first-years had HS GPA below 3.0 (12.20% 2.50-2.99, 2.13% 2.0-2.49, 0.20% 1.0-1.99), and applicants skew lower than enrollees, so roughly 80-88% of admits would clear the 3.0 bar: 0.78 x ~0.85 = ~0.66 (plausible range 0.58-0.72). Threshold-based, not a holistic cap; a CS applicant below 3.0 is still usually admitted to the university.",
+      "url": "https://luddy.indianapolis.iu.edu/admissions/undergraduate/freshman.html",
+      "year": "Fall 2027"
+    },
+    {
       "ipedsUnitId": 153603,
       "name": "Iowa State University",
       "admissionUnit": "UNIVERSITY",
@@ -529,6 +771,28 @@
       "directAdmit": false,
       "basis": "Iowa State admits first-years to the university by formula (Regent Admission Index); its application page says 'Iowa State does not make admission decisions by major.' Students select an intended major (CS) with no CS-specific selection at entry, so the CS rate is the overall rate (CDS 2025-26 C1: 21,652/24,625 = 0.8793).",
       "url": "https://www.iastate.edu/admission-and-aid/apply",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 175856,
+      "name": "Jackson State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "JSU's freshman admissions page describes a single online application to the university, with a 7-10 business day decision; it states no college- or major-specific first-year selection, and no CS-specific admission criteria were found. Overall admit rate is ~93% (IPEDS Fall 2024), so the CS rate is the overall rate. The CS bachelor's is reported under CIP 11.0101 (Computer and Information Sciences, General). directAdmit unverified.",
+      "url": "https://www.jsums.edu/admissions/freshman/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 232423,
+      "name": "James Madison University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific first-year selection found: the CS department FAQ says the program accepts any level of experience (including none), CS 149 assumes no programming background, and first-years plan their start with a CS First Year Advisor. CDS 2025-26 C6 does not mark selective admission to some programs. The university-level admission unit could not be confirmed from an admissions page, so admissionUnit is null; class U is the best-supported reading but is not stated outright by JMU.",
+      "url": "https://www.jmu.edu/cs/undergraduate/faq.shtml",
       "year": null
     },
     {
@@ -543,6 +807,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 155399,
+      "name": "Kansas State University",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.8,
+      "directAdmit": true,
+      "basis": "First-years apply to K-State and can be admitted directly into one of the Carl R. Ice College of Engineering's 15 degree programs (the BS in Computer Science is in this college) with a 3.00 high school GPA; the college says there is no cap on any degree program and no test requirement, and admits below 3.00 are 'reviewed individually' and otherwise placed in their second-choice program. The university's majors page calls engineering admission 'selective based on academic performance and space availability'. K-State publishes no engineering or CS applicant/admit counts. Overall Fall 2025 rate is 0.875 (CDS 2025-26 C1: 13,642/15,591). Estimate ~0.80 (about 0.9x overall, the same structural argument used for KU's threshold-based School of Engineering entry); plausible range 0.70-0.875. No by-residency split (estimate).",
+      "url": "https://engg.k-state.edu/academics/admissions/",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 486840,
       "name": "Kennesaw State University",
       "admissionUnit": "UNIVERSITY",
@@ -552,6 +827,17 @@
       "basis": "KSU advising: the Computer Science program has no specific admission requirements; only admission to Kennesaw State is required to declare the major (progression requires B or better in CSE 1321/1322).",
       "url": "https://advising.kennesaw.edu/explore_the_majors/computer_science.php",
       "year": null
+    },
+    {
+      "ipedsUnitId": 203517,
+      "name": "Kent State University at Kent",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Kent State's first-year requirements page lists the majors with extra admission criteria at entry (nursing, aerospace/mechatronics/industrial/cybersecurity engineering, architecture, interior/fashion design, fashion merchandising, music, musical theatre); Computer Science (BS/BA, College of Arts and Sciences) is not among them, so a student admitted to the Kent Campus can enter CS directly and the overall rate applies (CDS 2025-26 C1 16,015/25,526 = 0.627). No CS-specific counts published.",
+      "url": "https://www.kent.edu/admissions/first-year-student-requirements",
+      "year": "Fall 2025"
     },
     {
       "ipedsUnitId": 213543,
@@ -576,6 +862,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 159647,
+      "name": "Louisiana Tech University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "Louisiana Tech Policy 2306 (rev. 03/13/2024) sets only university-wide first-time freshman requirements (in-state: Regents Core 19 units, core GPA 2.5 or ACT 23/SAT 1130; out-of-state: ACT 26/SAT 1240/core GPA 3.0) and lists no separate first-year criteria for the College of Engineering & Science or Computer Science, so no CS-specific selection at entry; the CS rate is the overall rate. A secondary site (TopUniversities) quotes ACT 26/SAT 1240 for CS, but that matches the out-of-state university threshold and is not from Louisiana Tech, so it was ignored. directAdmit unverified.",
+      "url": "https://www.latech.edu/administration/policies/p-2306.php",
+      "year": null
+    },
+    {
       "ipedsUnitId": 239105,
       "name": "Marquette University",
       "admissionUnit": "UNIVERSITY",
@@ -584,6 +881,17 @@
       "directAdmit": true,
       "basis": "Marquette is direct-admit by college; CS sits in the broad Klingler College of Arts and Sciences, which has general college-prep requirements and no CS-specific cap. Marquette publishes no college-level admit rates (admitted student profile shows only GPA/test data), so the CS rate is treated as the overall rate.",
       "url": "https://www.marquette.edu/apply/profile.php",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 237525,
+      "name": "Marshall University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Marshall admits first-years to the university. The CS BS offers direct admission at ACT 21 composite + ACT Math 24 (SAT 1090 / Math 560); students with ACT composite 19-20 are admitted as 'Pre-Computer Science' and move into the major after meeting requirements including a 2.0 college GPA. That is a placement gate after admission, not a cap at first-year entry (same treatment as Texas State's pre-CS), so the overall rate applies. The page notes 'enrollment may be limited' but gives no cap or counts.",
+      "url": "https://www.marshall.edu/academics/programs/computer-science-bs/",
       "year": null
     },
     {
@@ -596,6 +904,17 @@
       "basis": "MIT admits all first-years to the Institute as a whole; stated field of interest does not affect admission, and students declare Course 6 (EECS) as early as spring of first year. No separate CS selection, so CS rate = overall rate.",
       "url": "https://www.veritasai.com/veritasaiblog/how-to-get-into-mit",
       "year": null
+    },
+    {
+      "ipedsUnitId": 204024,
+      "name": "Miami University-Oxford",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "CS (BS/BA, Dept. of Computer Science and Software Engineering, College of Engineering and Computing) is not among the programs Miami names as selected at entry: the deadlines page lists Honors College, nursing and Farmer School of Business majors as its competitive opportunities. Neither the CS program page nor the admission policy mentions CS-specific entry criteria, and no CS applicant/admit counts are published, so the overall Oxford rate applies (CDS 2024-25 C1 29,843/39,580 = 0.754). directAdmit left null: no page states whether CS is declared at admission.",
+      "url": "https://miamioh.edu/admission-aid/apply/dates-deadlines/undergraduate-students.html",
+      "year": "Fall 2024"
     },
     {
       "ipedsUnitId": 171100,
@@ -620,6 +939,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 220978,
+      "name": "Middle Tennessee State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "MTSU admits first-time freshmen to the university on published criteria (3.0 GPA, or ACT 22/SAT 1100, or 2.7 GPA + ACT 19/SAT 990; otherwise committee review) and names no separate admission to Computer Science or other majors at entry. The CS program page lists no freshman entry requirement. CS rate = overall rate.",
+      "url": "https://www.mtsu.edu/how-to-apply/undergraduate/",
+      "year": null
+    },
+    {
       "ipedsUnitId": 230959,
       "name": "Middlebury College",
       "admissionUnit": "UNIVERSITY",
@@ -629,6 +959,17 @@
       "basis": "Liberal arts college; applicants are admitted to the college and declare the CS major later (department's 'Navigating the Major' page describes declaration by enrolled students). No separate CS or engineering selection.",
       "url": "https://mediawiki.middlebury.edu/wiki/CS/NavigatingTheMajor",
       "year": null
+    },
+    {
+      "ipedsUnitId": 176080,
+      "name": "Mississippi State University",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.75,
+      "directAdmit": true,
+      "basis": "CS is in the Bagley College of Engineering, whose page says its freshman criteria apply to 'an engineering or computer science curriculum': ACT composite >=23 (SAT>=1130), or ACT 20-22 (SAT 1030-1120) with core GPA >=3.0, or any ACT/SAT with GPA >=3.5; otherwise admitted to MSU as Undeclared. No CS counts published. Argument: overall rate 0.836 (CDS 2025-26 C1 22,858/27,333); enrolled ACT composite P25 21 / P50 24, so a majority of admits clear the first criterion and the GPA paths catch more; estimate ~0.9x overall = 0.75, plausible range 0.65-0.82. Threshold criteria, not a holistic cap.",
+      "url": "https://www.bagley.msstate.edu/academics/admissions/",
+      "year": "Fall 2025"
     },
     {
       "ipedsUnitId": 178411,
@@ -642,6 +983,28 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 180461,
+      "name": "Montana State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "CS (Gianforte School of Computing) sits in the Norm Asbjornson College of Engineering, whose catalog states 'Students admitted to MSU will automatically be eligible for admission to the Norm Asbjornson College of Engineering programs.' No CS cap or separate selection at first-year entry.",
+      "url": "https://catalog.montana.edu/undergraduate/engineering/",
+      "year": "2026-27 catalog"
+    },
+    {
+      "ipedsUnitId": 185590,
+      "name": "Montclair State University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Montclair's first-year application page lists extra, program-specific admission steps only for Nursing (own deadline, essay, recommendations) and College of the Arts programs (auditions/portfolios); Computer Science has no separate requirement or cap at first-year entry, so the overall rate applies. The CS major's GPA/course-grade rules (catalog: 3.00 GPA and C- in CSIT 104/111 and a math course by the end of the second semester, per a search snippet of catalog.montclair.edu that could not be loaded) apply after enrollment.",
+      "url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/how-apply-montclairs-undergraduate-programs",
+      "year": null
+    },
+    {
       "ipedsUnitId": 185828,
       "name": "New Jersey Institute of Technology",
       "admissionUnit": "UNIVERSITY",
@@ -650,6 +1013,17 @@
       "directAdmit": true,
       "basis": "NJIT catalog lists uniform first-year admission requirements for all math/science/engineering/computing majors with no capped or competitive programs (only Honors College / accelerated programs differ). Students enter Ying Wu College of Computing majors without a separate CS selection, so CS rate = overall rate.",
       "url": "https://catalog.njit.edu/undergraduate/admissions-financial-aid/admissions/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 188030,
+      "name": "New Mexico State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "NMSU admits first-time freshmen on university-wide criteria (2.5 HS GPA, or 1060 SAT / 21 ACT, or top 20% of class); the CS department (College of Arts and Sciences) prospective-undergraduate page lists no separate admission requirement, selection or cap for the BS. Students can enter the major at admission, so the CS rate is the overall rate.",
+      "url": "https://computerscience.nmsu.edu/majors/prospective-undergraduates.html",
       "year": null
     },
     {
@@ -675,6 +1049,17 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 200332,
+      "name": "North Dakota State University-Main Campus",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific selection at first-year entry found: NDSU's first-year admission page describes one university-wide review (core courses, GPA; test-optional), and the CS department (College of Engineering) and its undergraduate program page state no admission requirement for the major. CS rate = overall rate.",
+      "url": "https://www.ndsu.edu/programs/undergraduate/computer-science",
+      "year": "Fall 2027"
+    },
+    {
       "ipedsUnitId": 167358,
       "name": "Northeastern University",
       "admissionUnit": "MAJOR",
@@ -684,6 +1069,39 @@
       "basis": "Northeastern admits first-years directly into a college/major, and CS students go into Khoury College (College Transitions lists it as direct admit). It publishes no Khoury-specific admit rate. Overall rate for 2024-25: 5.2% (5,132 of 98,425, per College Transitions), and the regular-decision rate was ~3.8%. Khoury/CS is a high-demand college, so it is estimated below the overall rate at ~4%. Counselor sites claim 3-4%, but they are not independently sourced.",
       "url": "https://www.collegetransitions.com/blog/how-to-get-into-northeastern-university/",
       "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 105330,
+      "name": "Northern Arizona University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "NAU catalog page for the BS in Computer Science (School of Informatics, Computing, and Cyber Systems) states no admission requirement beyond NAU admission (only in-program grade rules: C or better in CS core, 2.0 GPA); the SICCS page and NAU admissions FAQ name only nursing and dental hygiene as competitive programs. No CS-specific selection at first-year entry, so the CS rate is the overall rate.",
+      "url": "https://catalog.nau.edu/Catalog/details?plan=CSBSCSX",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 147703,
+      "name": "Northern Illinois University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "NIU 2025-26 catalog, Limited Admissions: 'The total number of students accepted into a computer science major is limited ... and is competitive'; formal admission requires at least 30 semester hours, a 2.50 GPA and ENGL/MATH/CSCI 240 prerequisites, with applications filed at the department by current NIU students. That cap applies after enrollment, so first-year entry is general NIU admission (GPA 3.0+ guaranteed, test free) and the overall rate applies.",
+      "url": "https://catalog.niu.edu/content.php?catoid=62&navoid=3268",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 157447,
+      "name": "Northern Kentucky University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "NKU admits first-years to the university (2.75+ unweighted GPA direct admit) with no program-level selection at entry described on its admissions pages; CDS 2025-26 C6 does not mark selective admission to some programs. No CS-specific first-year admission criteria found (the CS department page URL returned 404). Overall rate applies.",
+      "url": "https://www.nku.edu/admissions-aid/choose-your-path/undergraduate/admissions-process/index.html",
+      "year": null
     },
     {
       "ipedsUnitId": 147767,
@@ -697,6 +1115,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 171571,
+      "name": "Oakland University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "No CS-specific selection at first-year entry: OU's first-year page lists Nursing and Business Honors as direct-admit programs, not engineering/CS. Catalog (as summarized by a catalog.oakland.edu search result; the program page now redirects to oakland.edu/registrar/catalog and could not be opened): students enter as Pre-Computer Science and need approved major standing (2.0 average in MTH 1554, 1555, 2775, APM 2663 and a lab science) before 3000-level courses, a post-enrollment gate. CS rate = overall rate.",
+      "url": "https://www.oakland.edu/futurestudents/apply/freshmen/",
+      "year": null
+    },
+    {
       "ipedsUnitId": 204796,
       "name": "Ohio State University",
       "admissionUnit": "MAJOR",
@@ -706,6 +1135,39 @@
       "basis": "Since Autumn 2023 the College of Engineering caps CSE/CIS as one of the 'Big 4' oversubscribed pre-majors: applicants must select the CSE (Pre) major on the Common App and are selected for it during university admission; students who enter other programs cannot transfer in later; pre-majors still apply to the full major after prerequisite coursework (COE memo, Jan 2023: 'hundreds more students desire CSE/CIS than the unit can teach'). No official CSE/COE first-year admit count is published (only unreliable SEO pages claim 20-30%). Estimate ~0.5x the overall 60.6% rate (Fall 2024), in line with capped public CS programs at Purdue and Virginia Tech.",
       "url": "https://oaa.osu.edu/sites/default/files/uploads/caa/meetings/2022-23/03-01-2023/COE%2520Admission%2520to%2520Major%2520Update%25202022-23.pdf",
       "year": "Fall 2024"
+    },
+    {
+      "ipedsUnitId": 204857,
+      "name": "Ohio University-Main Campus",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "CS (BSCS, Russ College of Engineering and Technology) is entered directly at admission. The CS page states it is 'necessary to have met general admissions requirements for Ohio University and completed four years of college-prep math, at least one year of chemistry or physics, and at least one additional year of chemistry, physics, or an engineering science'; top-30% rank and ACT 24 are described only as 'most likely to be successful', not a cut-off. These are coursework prerequisites, not a capped or holistic CS selection, and OU publishes no CS applicant/admit counts, so the overall rate applies (CDS 2025-26 C1 21,831/25,126 = 0.869). Caveat: applicants lacking the math/science prerequisites would not get direct CS entry.",
+      "url": "https://www.ohio.edu/engineering/eecs/undergraduate/computer-science",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 207388,
+      "name": "Oklahoma State University-Main Campus",
+      "admissionUnit": null,
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.7,
+      "directAdmit": null,
+      "basis": "OSU publishes no CS applicant/admit counts. The admissions site sets university assured-admission criteria (3.0 GPA + top 33.3% rank, 3.0 core GPA, or 24 ACT/1160 SAT; holistic review otherwise) and notes some colleges add program-specific criteria. WebSearch snippets (not page reads; okstate.edu blocked scripted fetches) indicate new engineering students enter CEAT's pre-professional school, with direct entry tied to thresholds (a 2019-20 catalog: ACT 24 / math 24 or a GPA alternative), i.e. fixed thresholds rather than a capped review. Without data, the threshold structure is not a reason for a large discount: estimate ~0.70 against the Fall 2025 overall 0.7367 (CDS 2025-26 C1: 20,646/28,024); plausible range 0.60-0.74. Re-check CEAT's current freshman criteria and which college houses the CS BS.",
+      "url": "https://go.okstate.edu/admissions/freshman/admission-requirements",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 232982,
+      "name": "Old Dominion University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "ODU's undergraduate admissions page says admission to ODU does not guarantee admission to a specific program and lists the programs that require an additional application after admission (Cytotechnology, Dental Hygiene, Environmental Health, Medical Technology, Nuclear Medicine Technology, Nursing, Ophthalmic Technology). Computer Science is not on that list, so there is no CS-specific selection at first-year entry and the overall rate applies.",
+      "url": "https://www.odu.edu/admission/undergraduate",
+      "year": null
     },
     {
       "ipedsUnitId": 209542,
@@ -749,6 +1211,17 @@
       "directAdmit": false,
       "basis": "Liberal arts college: students are admitted to the college and declare majors later (students can switch into CS after arriving, per Pomona's own 'Why I Majored in Computer Science' story). No separate CS admission or major cap at entry, so the CS rate is the overall rate.",
       "url": "https://www.pomona.edu/node/3779",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 209807,
+      "name": "Portland State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "PSU CS program page: students are admitted to the university and then 'must also meet the eligibility requirements and opt into the upper division program' (Maseeh College). The filter is post-enrollment, so there is no CS-specific selection at first-year entry; CS rate = overall rate.",
+      "url": "https://www.pdx.edu/academics/programs/undergraduate/computer-science",
       "year": null
     },
     {
@@ -807,6 +1280,17 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 184782,
+      "name": "Rowan University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Rowan's first-year requirements list program-specific extras only for art/theatre/dance/music (portfolio/audition), and the application calendar gives separate applications only for BSN and the accelerated BS/MD, BS/DO and BS/PA programs. The BS in Computer Science catalog entry only recommends several years of high school math/programming; no separate CS application or cap at first-year entry was found, so the overall rate applies.",
+      "url": "https://catalog.rowan.edu/preview_program.php?catoid=13&poid=7210",
+      "year": null
+    },
+    {
       "ipedsUnitId": 186380,
       "name": "Rutgers University-New Brunswick",
       "admissionUnit": "UNIVERSITY",
@@ -829,6 +1313,39 @@
       "year": null
     },
     {
+      "ipedsUnitId": 227881,
+      "name": "Sam Houston State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Freshmen are admitted to SHSU under university-wide automatic-admission criteria (3.0 GPA, top 10%, GPA/test combinations, dual-credit) with holistic review otherwise; the admissions page states no major-specific admission. CS is in the College of Science and Engineering Technology and is not described as capped. Tentative: the catalog's CS page could not be loaded to confirm there is no program-level entry requirement.",
+      "url": "https://www.shsu.edu/admissions/apply/freshmen-steps-checklist.php",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 122409,
+      "name": "San Diego State University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.25,
+      "directAdmit": true,
+      "basis": "SDSU admits first-years by major (all majors impacted for 2027-28 per CSU; alternate-major fallback per admissions site) but publishes no per-major applicant/admit counts (searched admissions site; none found). Overall Fall 2025 C1 rate is 0.374 (35,709/95,444). Argument: CS is a high-demand impacted major (339 CS bachelor's in IPEDS, one of SDSU's larger programs) and SDSU weighs 'Preparation Toward Indicated Area of Study (Major)' (math/science) for it; at peer SJSU, CS carries one of the 8 highest of 131 major thresholds while 93 majors admit at the floor, so CS runs well below the campus rate. Estimate ~0.25 (plausible 0.15-0.35). Rejected: overall rate as CS rate (would ignore by-major selection).",
+      "url": "https://admissions.sdsu.edu/first-years",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 122755,
+      "name": "San Jose State University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.45,
+      "directAdmit": true,
+      "basis": "SJSU ranks CSU-eligible first-years within each major and publishes only minimum impaction indexes, not counts (Fall 2026 page: CS minimum 3240; 93 of 131 majors at the 2000 floor; CS is 8th-highest of 131, behind ME 4920, CompE 4860, AE 4320, CE 4080, BME/SE 3900, Aviation 3660; CS had no capacity for alternate majors). Overall Fall 2025 C1 rate is 0.804 (29,845/37,124), driven by the many floor-level majors. Argument: a CS-specific cutoff well above the floor puts CS materially below the campus rate; without the index distribution the size is uncertain. Estimate ~0.45 (plausible 0.30-0.60). Rejected: overall rate (ignores the CS cutoff).",
+      "url": "https://www.sjsu.edu/admissions/impaction/freshmen-impaction-results/2026-fall.php",
+      "year": "Fall 2026"
+    },
+    {
       "ipedsUnitId": 122931,
       "name": "Santa Clara University",
       "admissionUnit": "UNIVERSITY",
@@ -848,6 +1365,28 @@
       "directAdmit": false,
       "basis": "Liberal arts college admitting to the college as a whole; students declare majors (incl. Computer Science) between second semester of first year and sophomore spring with adviser approval only. No separate CS or engineering selection at entry.",
       "url": "https://www.smith.edu/academics/class-deans/majors-minors-concentrations",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 219356,
+      "name": "South Dakota State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "SDSU's first-time student admission page lists only university-wide criteria (any one of ACT 18 / SAT 970, Smarter Balanced level 3, HS GPA 2.6, or top 60% of class); no CS-specific entry selection was found on SDSU pages (CS department page returned 404, catalog search returned nothing). Treated as no CS selection at entry, so the overall rate (98%, College Navigator Fall 2024) applies. Weaker evidence than a direct 'apply to the university' statement; re-check if SDSU's EECS department lists program entry requirements.",
+      "url": "https://www.sdstate.edu/admissions/first-time-students",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 149222,
+      "name": "Southern Illinois University-Carbondale",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "CS (School of Computing, College of Engineering, Computing, Technology, and Mathematics). The ECTM catalog names only the engineering BS programs (Civil, Computer, Electrical, Environmental, Mechanical) as selective at entry; the CS BS requirements page lists no admission criteria, and new students eligible for the BA in CS 'must meet University entrance requirements and program requirements for admission to the major' (unspecified). The admissions screening list names 'College of Engineering' and 'Business and Administration' but not Computing. CDS 2025-26 C6 does not mark selective admission to some programs. No CS-specific selection found, so the overall rate applies (low confidence: the 'College of Engineering' screening could cover Computing).",
+      "url": "https://catalog.siu.edu/colleges/ectm.php",
       "year": null
     },
     {
@@ -928,6 +1467,28 @@
       "year": null
     },
     {
+      "ipedsUnitId": 221847,
+      "name": "Tennessee Technological University",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.71,
+      "directAdmit": true,
+      "basis": "No CS admit count published. Structural argument: first-years who list Engineering incl. Computer Science must meet threshold criteria above the university minimum (2.85 HS GPA, 17 ACT Composite, 17 ACT Math sub-score vs. general 3.0 GPA, or 2.5 GPA + 17 ACT); those who miss them are admitted to the university's Student Success Program, not CS. The bar is modest relative to the enrolled profile (CDS 2025-26 ACT 21-27), so estimate ~0.9x the overall Fall 2025 rate 0.7866 = ~0.71 (plausible 0.65-0.78). Same reasoning as the ASU threshold-based estimate.",
+      "url": "https://www.tntech.edu/admissions/freshmen/index.php",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 224147,
+      "name": "Texas A & M University-Corpus Christi",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "TAMU-CC admits first-years to the university (top-two-quartile guarantee, holistic review otherwise). Its freshman page lists the programs with extra requirements, all applied after university acceptance (nursing, medical laboratory science, engineering, music, theatre, BFA art); computer science is not among them, so the overall rate applies to CS applicants.",
+      "url": "https://www.tamucc.edu/admissions/first-time-freshmen.php",
+      "year": null
+    },
+    {
       "ipedsUnitId": 228723,
       "name": "Texas A&M University",
       "admissionUnit": "SCHOOL",
@@ -950,6 +1511,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 228459,
+      "name": "Texas State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Freshmen apply to Texas State; any admitted student can declare Computer Science. Since Fall 2025 the CS BS has an entry requirement of Calculus I readiness (SAT Math 600 / ACT Math 27 / Accuplacer AAF 276+ / credit for MATH 2417 or 2471); students who don't meet it are placed in pre-Computer Science and moved to the full major once qualified. This is a placement gate after admission, not a cap at first-year entry, so the overall rate applies.",
+      "url": "https://cose.txst.edu/cose-majors/admissions-requirements.html",
+      "year": null
+    },
+    {
       "ipedsUnitId": 229115,
       "name": "Texas Tech University",
       "admissionUnit": "SCHOOL",
@@ -958,6 +1530,39 @@
       "directAdmit": true,
       "basis": "First-years apply to TTU; those meeting the Whitacre College of Engineering requirement (qualified for MATH 1451 Calculus I) enter the college's foundational curriculum with CS as their intended major. Applicants who miss it are still admitted to TTU through the eXplore STEM pathway and can transfer in after 12 hours, a 2.75 TTU GPA and MATH 1451 with a C. That is a readiness threshold rather than a capped CS selection, and no CS or engineering admit counts are published. The real filter comes after enrollment: upper-division entry depends on the foundational-curriculum GPA set by each department. So class U, with the overall rate (CDS 2025-26 C1 0.6906) standing as the CS rate.",
       "url": "https://www.depts.ttu.edu/coe/undergraduate/admissions.php",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 200800,
+      "name": "The University of Akron Main Campus",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "No CS-specific selection at first-year entry: 'Students who meet The University of Akron's admission requirements and choose engineering as their major are directly admitted into the College' (College of Engineering and Polymer Science, which houses the CS BS). University admission is holistic and test-optional (CDS 2025-26 C1 10,427/13,503 = 0.7722).",
+      "url": "https://www.uakron.edu/academics_majors/programs/program-details?prgid=f69e202aadbf35c6df7abb467b5995df",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 100751,
+      "name": "The University of Alabama",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "UA admits first-years through one university application; the College of Engineering (home of CS) states 'There is no separate application for admission into the Lee J. Styslinger Jr. College of Engineering' (only Musical Audio Engineering needs an audition). Engineering/CS freshmen enter the Freshman Engineering Program and advance to the major later, so there is no CS-specific selection at entry (same pattern as Auburn).",
+      "url": "https://eng.ua.edu/admissions/undergraduate-admissions/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 180489,
+      "name": "The University of Montana",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "The CS department's undergraduate page lists only 'general University admission requirements' plus recommended high-school preparation; access to CS courses depends on completing prerequisites (C- or better), with lower-division courses open first-come to anyone with prerequisites. No CS selection at first-year entry.",
+      "url": "https://www.umt.edu/computer-science/undergraduate/default.php",
       "year": null
     },
     {
@@ -983,6 +1588,61 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 228796,
+      "name": "The University of Texas at El Paso",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Undergraduate catalog, College of Engineering: 'All students enter the Miguel A. Loya College of Engineering through Engineering Edge Center'; Computer Science majors enter as Lower-Division-Computer Science majors and petition to join the department when enrolled in Calculus I (MATH 1411), with a minimum 2.0 GPA for change of major. This is an advising/placement step after admission to UTEP, not a cap at first-year entry, so the overall rate (C1 99.9%) applies.",
+      "url": "https://catalog.utep.edu/undergrad/college-of-engineering/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 229027,
+      "name": "The University of Texas at San Antonio",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "UTSA's CS BS page (College of AI, Cyber and Computing): 'There are no additional admission requirements to declare this major. You must meet UT San Antonio's general admission requirements.' So CS first-years are admitted on the university's criteria and the overall rate applies. UTSA is MAJOR overall because some majors (e.g. Computer Engineering) do screen at entry.",
+      "url": "https://future.utsa.edu/programs/undergraduate/computer-science/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 227368,
+      "name": "The University of Texas Rio Grande Valley",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Freshmen apply to UTRGV through ApplyTexas; the freshman admissions page lists only university-wide requirements (transcript, optional tests and essay, holistic review), and the Department of Computer Science page describes the BS with no separate admission step. No CS-specific selection at first-year entry was found, so the overall rate applies. Tentative: the catalog's CS entry rules were not checked.",
+      "url": "https://www.utrgv.edu/cecs/departments/csci/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 206084,
+      "name": "The University of Toledo",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.8889,
+      "directAdmit": true,
+      "basis": "Structural argument, no published CS counts: the BS in Computer Science (and CSE) sits in the College of Engineering, whose first-year entry is a published threshold, not a cap: 3.5 HS GPA + B in pre-calculus test-free, or 3.0-3.49 GPA with 22 ACT/1100 SAT, plus chemistry and 4 years of math. Applicants admitted to the university who miss it go to Exploratory Studies (still admitted to UToledo). With 89% of applicants admitted overall (CDS 2025-26 C1 9,397/10,571) and no evidence of a CS-specific cap, the CS-intended applicant's chance of admission to UToledo is estimated at the overall rate; the chance of direct entry to CS is lower for students below the engineering threshold, but no data quantify it. Rejected: inventing a lower rate without counts.",
+      "url": "https://www.utoledo.edu/admission/undergraduate/admission-standards/",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 164076,
+      "name": "Towson University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "Towson admits first-years through a single holistic review (CDS 2025-26 C7 note; the 'factors differ by program' box is blank). The Department of Computer & Information Sciences undergraduate page lists the CS BS and tracks with no separate first-year application or cap. No CS-specific selection at entry was found, so the overall rate applies. Caveat: the undergraduate catalog page (which would show any post-enrollment admission-to-major rule) failed to load.",
+      "url": "https://www.towson.edu/fcsm/departments/computerinfosci/undergrad/",
+      "year": null
+    },
+    {
       "ipedsUnitId": 168148,
       "name": "Tufts University",
       "admissionUnit": "UNIVERSITY",
@@ -1005,6 +1665,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 196060,
+      "name": "University at Albany",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific selection found at first-year entry: the 2025-26 undergraduate bulletin for the Department of Computer Science lists degree requirements but no admission-to-major gate (only the honors and BS/MS programs have GPA criteria), and UAlbany's first-year admissions pages describe a single university application with no CS-specific criteria. Overall CDS 2025-26 C1 rate 25,123/35,664 = 0.704. admissionUnit left null because no page states how first-years are placed into majors.",
+      "url": "https://www.albany.edu/undergraduate_bulletin_archive/2025-26/department-computer-science.php",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 196088,
       "name": "University at Buffalo",
       "admissionUnit": "SCHOOL",
@@ -1016,6 +1687,28 @@
       "year": null
     },
     {
+      "ipedsUnitId": 100663,
+      "name": "University of Alabama at Birmingham",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "UAB admits first-years through a single university application (uab.edu/admissions/apply/freshman/how-to-apply) with an intended major; the CS department (College of Arts & Sciences) undergraduate page links only to 'Apply to UAB' and lists no separate CS application, cap or criteria. No CS-specific selection at entry found, so the CS rate is the overall rate (CDS 2025-26: 94.2%). The UAB catalog could not be reached to confirm.",
+      "url": "https://www.uab.edu/cas/computerscience/undergraduate-programs",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 100706,
+      "name": "University of Alabama in Huntsville",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "UAH's freshman admission page describes one university-wide evaluation (GPA, coursework, ACT/SAT; 3.0 GPA + 21 ACT / 1060 SAT benchmark) with no college- or major-specific criteria; the CS department (College of Science) undergraduate page lists no separate application or cap. No CS-specific selection at entry, so the CS rate is the overall rate (CDS 2025-26: 62.9%).",
+      "url": "https://www.uah.edu/admissions/undergraduate/apply-for-admission/freshmen",
+      "year": null
+    },
+    {
       "ipedsUnitId": 104179,
       "name": "University of Arizona",
       "admissionUnit": "MAJOR",
@@ -1024,6 +1717,17 @@
       "directAdmit": true,
       "basis": "First-years are reviewed 'across all majors a student expresses interest in' and 'admitted to the major where we believe they will be best positioned for success' (application-review page), so CS can be a first-year major, but no CS-specific criteria, cap or counts are published. The CS department lets current UA students declare CS through an online workshop, and the real filter is 'Advanced Standing', evaluated after the foundational 100/200-level CSC courses (cs.arizona.edu/undergraduate/bachelor-science). Selection happens after enrollment, so U: first-year CS rate = overall (0.8351 in CDS 2025-26). Placement into a different major than requested at entry is possible but unquantified.",
       "url": "https://www.cs.arizona.edu/undergraduate/bachelor-science",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 106397,
+      "name": "University of Arkansas",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "Freshman page: 'You do not have to pick a major now'; engineering students (CS is in the College of Engineering) 'declare their major during the First-Year Engineering program'. The First-Year Engineering page lists no college-specific freshman admission criteria beyond university admission (math placement only). No CS selection at entry found, so CS rate = overall rate (0.7388, CDS 2025-26). directAdmit left null: students enter FEP and declare CS later.",
+      "url": "https://engineering.uark.edu/student-experience/first-year-engineering/",
       "year": null
     },
     {
@@ -1159,6 +1863,28 @@
       "year": "Fall 2026"
     },
     {
+      "ipedsUnitId": 126580,
+      "name": "University of Colorado Colorado Springs",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.85,
+      "directAdmit": true,
+      "basis": "Structural argument; no CS counts published. Overall first-year rate 0.967 (CDS 2025-26 C1: 10,436/10,797). BS CS is in the College of Engineering and Applied Science, whose assured first-year admission needs top-30% class rank and ACT 25+/SAT 1120+; that SAT bar is above UCCS's enrolled median (C9 SAT composite 50th percentile 1,095), so many applicants go to Engineering Committee review ('not guaranteed admission'). Assumed ~0.85 (plausible range 0.70-0.95).",
+      "url": "https://eas.uccs.edu/academics/programs/computer-science-bs",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 126562,
+      "name": "University of Colorado Denver/Anschutz Medical Campus",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.65,
+      "directAdmit": true,
+      "basis": "Structural argument; no CS or college-level counts published. Overall first-year rate 0.747 (CDS 2024-25 C1: 11,151/14,931). CS is in the College of Engineering, Design, and Computing, which the admissions site says is 'more competitive than general admission, with particular emphasis on strength in math coursework'. Assumed a modest discount to ~0.65 (plausible range 0.50-0.75). CDS C1 has no by-college breakout.",
+      "url": "https://www.cudenver.edu/undergraduate-admissions/first-year-admissions/admission-requirements",
+      "year": "Fall 2024"
+    },
+    {
       "ipedsUnitId": 129020,
       "name": "University of Connecticut",
       "admissionUnit": "MAJOR",
@@ -1203,6 +1929,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 141574,
+      "name": "University of Hawaii at Manoa",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific selection at first-year entry found. The ICS department's B.S. in Computer Science page states no admission requirement, selective process or GPA threshold for entering the major and links only to general UH Manoa admissions; the freshman admissions page lists the direct-entry selective programs (Shidler Business Freshman Direct Admit, Nursing) and CS is not among them. CS rate = overall rate. directAdmit unknown (couldn't confirm whether freshmen declare ICS on the application).",
+      "url": "https://www.ics.hawaii.edu/academics/undergraduate-programs/bs/",
+      "year": "Fall 2027"
+    },
+    {
       "ipedsUnitId": 225511,
       "name": "University of Houston",
       "admissionUnit": "MAJOR",
@@ -1212,6 +1949,17 @@
       "basis": "UH lists Computer Science (College of Natural Sciences & Mathematics) among freshman 'majors with additional requirements': assured admission needs top 10%, a 3.8+ core GPA, or 1400+ SAT/32+ ACT with a 3.0 GPA (plus 2 lab sciences, Algebra II, Geometry, Pre-Calculus), vs the university's assured pathways of top 10%, 3.5 GPA, or 1250 SAT/26 ACT; NSM says its standards are higher than UH's general criteria. No CS or NSM applicant/admit counts are public (the IR Statistical Handbook admissions dashboard is Tableau and did not render in the browser; CDS 2025-26 C1 is university-wide: 26,312/34,728 = 0.7577). The NSM SAT bar (1400) sits above the enrolled-class SAT 75th percentile (1310), so it is stiffer than the threshold schemes at ASU (~0.9x) and Tennessee engineering (~0.8x), though the top-10% path is unchanged. Estimate ~0.73x the 0.7577 overall rate = 0.55. Low confidence.",
       "url": "https://www.uh.edu/undergraduate-admissions/academics/_files/additional-requirements-freshman.pdf",
       "year": "Fall 2027"
+    },
+    {
+      "ipedsUnitId": 142285,
+      "name": "University of Idaho",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "First-years apply to the University of Idaho, not to a college or major; the application asks for an intended program but students 'can apply as undecided and choose or change your major later'. Admission is GPA/test-formula based with no CS-specific selection at entry.",
+      "url": "https://www.uidaho.edu/admissions/apply/first-year",
+      "year": null
     },
     {
       "ipedsUnitId": 145600,
@@ -1269,6 +2017,39 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 160658,
+      "name": "University of Louisiana at Lafayette",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "UL Lafayette's first-year application process page gives only university-wide requirements (2.0 GPA, English/math readiness via ACT/SAT/Accuplacer or 3.0 GPA, in-state Core 4 GPA 2.5 waived with ACT 23/SAT 1130; out-of-state ACT 26/SAT 1230 alternatives), rolling admission, and describes applying to the university as a whole with no college or major selection. No CS-specific first-year selection found, so the CS rate is the overall rate. directAdmit unverified.",
+      "url": "https://louisiana.edu/admissions-aid/application-process",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 157289,
+      "name": "University of Louisville",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.6,
+      "directAdmit": true,
+      "basis": "First-years are admitted into the J.B. Speed School of Engineering (which houses Computer Science & Engineering and the Computer Science BA) only if they meet published thresholds: 3.0 weighted GPA plus 1200 SAT or 25 ACT plus 590 SAT Math or 25 ACT Math (test-optional route: 3.5 unweighted GPA plus college algebra/precalc/calculus with A/B grades). No CS- or Speed-specific admit counts are published. The bar sits above UofL's enrolled first-year medians (CDS 2024-25 C9: SAT composite 25th/50th/75th 1010/1120/1230, SAT Math 510/570/630), so a meaningful share of applicants who list CS would miss it and be placed elsewhere; estimate ~0.60 vs the 0.7941 overall rate (plausible range 0.50-0.70). Threshold-based, not a holistic cap.",
+      "url": "https://louisville.edu/admissions/apply/program-specific-admissions-criteria",
+      "year": "Fall 2027"
+    },
+    {
+      "ipedsUnitId": 161253,
+      "name": "University of Maine",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "Applicants name a first- and second-choice program; some programs are capped (Mechanical Engineering applications after Feb. 28 space-available; Nursing has its own essays), hence admissionUnit MAJOR. No CS-specific cap, criteria or admit counts found on UMaine admissions pages; with a Fall 2024 overall rate of 0.966 (13,572/14,044) the overall rate is used.",
+      "url": "https://umaine.edu/admissions/apply/apply-info/",
+      "year": "Fall 2024"
+    },
+    {
       "ipedsUnitId": 163286,
       "name": "University of Maryland",
       "admissionUnit": "MAJOR",
@@ -1302,6 +2083,28 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 166638,
+      "name": "University of Massachusetts-Boston",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "UMass Boston asks applicants to select a major within one of its colleges and admits 'based on the requirements established by that college' (undergraduate catalog Admissions page), hence admissionUnit SCHOOL; CS sits in the College of Science and Mathematics and applicants apply through the standard freshman application (cs.umb.edu/admissions). No CS-specific criteria or admit counts found, and without data SCHOOL alone is no reason to discount, so the overall rate (CDS 2023-24 C1 17,353/20,918 = 0.830) applies.",
+      "url": "https://catalog.umb.edu/content.php?catoid=54&navoid=9280",
+      "year": "Fall 2023"
+    },
+    {
+      "ipedsUnitId": 167987,
+      "name": "University of Massachusetts-Dartmouth",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "UMass Dartmouth accepts students 'into specific majors and programs of study' using general plus major-specific standards, hence admissionUnit MAJOR. The programs it names as competitive are nursing, biology, engineering and psychology; CS (Computer & Information Science dept, College of Engineering) has no published separate criteria or admit counts. With no CS-specific data and a Fall 2024 overall rate of 0.906 (9,670/10,669), the overall rate is used; a reviewer may treat CS as part of 'engineering' and discount slightly.",
+      "url": "https://www.umassd.edu/undergraduate/requirements/",
+      "year": "Fall 2024"
+    },
+    {
       "ipedsUnitId": 166513,
       "name": "University of Massachusetts-Lowell",
       "admissionUnit": "MAJOR",
@@ -1311,6 +2114,17 @@
       "basis": "UML admits first-years to a first-choice major (Solution Center: 'admitted to UMass Lowell, but not into your first-choice major'), so CS selects at entry. No CS or Kennedy College of Sciences applicant/admit counts are published (CDS 2024-25 gives university-wide C1 only: 11,345/13,676 = 0.8296; the DAIR site has only Facts & Figures and the CDS). Structural estimate ~0.87x overall = 0.72 (plausible range 0.60-0.83): CS is a high-volume major (computer and information sciences = 12.5% of bachelor's, CDS J1) with an internal-transfer gate (B- in Computing I, 2.3 GPA, space available), which implies some selection at entry, but the admissions office singles out only nursing as 'uniquely competitive', so CS is unlikely to sit far below the overall rate. Same kind of argument as the Drexel entry (~0.8x overall). Rejected: an unsourced aggregator '44% CS acceptance rate' (select.gradright.com), likely graduate data.",
       "url": null,
       "year": "Fall 2024"
+    },
+    {
+      "ipedsUnitId": 220862,
+      "name": "University of Memphis",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "UofM CS department: 'To apply to any of our degree programs, you must apply to the University of Memphis' and 'All undergraduate admissions are handled by the University's Admissions office.' No CS-specific first-year selection or published cap found; university requirements page lists only university-level criteria.",
+      "url": "https://www.memphis.edu/cs/future_students/undergrad.php",
+      "year": null
     },
     {
       "ipedsUnitId": 135726,
@@ -1346,6 +2160,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 176017,
+      "name": "University of Mississippi",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.85,
+      "directAdmit": true,
+      "basis": "CS (BSCS) is in the School of Engineering. Catalog: direct admission into a School of Engineering degree program requires ACT Math >= 24 (or SAT equivalent) OR core HS GPA >= 3.2 (no test needed); others are admitted to UM in another major. No CS-specific counts published. Argument: overall rate 0.974 (CDS 2025-26 C1 36,635/37,621); enrolled ACT Math median is 23 (C9), so roughly half meet the math path, but the 3.2 core-GPA path is an alternative most admits likely meet. Estimate ~0.85 (~0.87x overall), plausible range 0.75-0.95. Threshold, not a holistic cap.",
+      "url": "https://catalog.olemiss.edu/schools/engineering/",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 178396,
       "name": "University of Missouri",
       "admissionUnit": "UNIVERSITY",
@@ -1354,6 +2179,28 @@
       "directAdmit": true,
       "basis": "MU catalog: CS is in the College of Engineering, and students pursuing BS degrees in the College of Engineering must meet MU's General Admission Standard (plus recommended HS math/science coursework); no separate CS cap or selection found, so CS admission is the university admission.",
       "url": "https://catalog.missouri.edu/collegeofengineering",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 178402,
+      "name": "University of Missouri-Kansas City",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.55,
+      "directAdmit": true,
+      "basis": "Structural argument; no CS counts published. Overall first-year rate 0.649 (CDS 2025-26 C1: 4,907/7,557). Computer science and IT is one of the School of Science and Engineering programs with its own automatic-admission bar (self-reported 3.0 GPA plus ACT 24 composite and 25 math), above the general bar (2.75 core GPA; STEM also needs Algebra II or ACT math 22). UMKC's enrolled ACT composite runs 20-29 (C9), so many CS applicants miss the automatic bar; the page does not say how they are handled (university-wide provisional/holistic review exists). Assumed ~0.55 (plausible range 0.40-0.65).",
+      "url": "https://www.umkc.edu/admissions/how-to-apply/first-time-college-students/admission-requirements.php",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 181394,
+      "name": "University of Nebraska at Omaha",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "UNO applies one first-year standard to all applicants (16 core units plus a 3.0 GPA, upper-50% class rank, ACT 20+ or SAT 1040+; others via admission by review). The College of Information Science & Technology (home of the CS BS) tells applicants to 'choose an IS&T major when you create your online account' and lists no separate selection, so a first-year can start in CS with no CS-specific filter. Overall rate 0.87 (College Navigator, Fall 2024).",
+      "url": "https://www.unomaha.edu/college-of-information-science-and-technology/admissions/index.php",
       "year": null
     },
     {
@@ -1368,6 +2215,28 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 182281,
+      "name": "University of Nevada, Las Vegas",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.8395,
+      "directAdmit": true,
+      "basis": "ESTIMATE = the overall rate (CDS 2025-26 C1 12,820/15,271 = 0.8395). Argument: CS students 'must ... be admitted to the College of Engineering' (unlv.edu/cs/admissions), so the unit is SCHOOL, but the only published thresholds are minimums (archived 2025-26 catalog: 'Admission to the Major: Minimum GPA 2.25'; transfers need 2.5 for the college) and no college-level applicant/admit counts or first-year selection criteria were found. Per the field guide, SCHOOL alone is no reason to discount, so no lower rate is assumed. Plausible range 0.75-0.85.",
+      "url": "https://www.unlv.edu/cs/admissions",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 182290,
+      "name": "University of Nevada, Reno",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "Freshmen apply to the university (3.0 core GPA; tests optional). College of Engineering: 'All incoming engineering students come in as undeclared engineering with a sub-plan in the major they would like to pursue'; students must be enrolled in calculus (MATH 181) to declare a specific major such as CSE. No selective first-year CS admission. Overall rate = CDS 2025-26 C1 15,908/19,136.",
+      "url": "https://www.unr.edu/engineering/student-resources/advising/new-students",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 183044,
       "name": "University of New Hampshire",
       "admissionUnit": "UNIVERSITY",
@@ -1376,6 +2245,28 @@
       "directAdmit": true,
       "basis": "UNH admissions decisions page lists competitive majors as many health/human-services programs and all business majors; CS (CEPS) is not among them. First-years apply to a major (CEPS also offers a 'Steps to CEPS' pathway for those not admitted directly), so CS admission is effectively the university admission.",
       "url": "https://admissions.unh.edu/application-decisions",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 187985,
+      "name": "University of New Mexico",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "UNM CS undergraduate admissions page: entering freshmen specify CS on the University application and 'must first enter the School of Engineering'; students denied department admission for lack of credits/courses may take CS classes and reapply later. The CS-specific filter is applied after enrollment, so no CS-specific selection at first-year entry; CS rate = UNM overall rate.",
+      "url": "https://www.cs.unm.edu/admissions/undergraduate-admissions.html",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 159939,
+      "name": "University of New Orleans",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "The freshman admission page (now branded LSU New Orleans) lists university-wide criteria only (Louisiana: Core 4, 2.0 GPA plus core GPA 2.5 or ACT 23/SAT 1140; out-of-state: ACT 26 or the in-state criteria) and asks applicants to confirm a 'program of interest'; no CS or engineering-specific first-year requirements are stated, so the CS rate is the overall rate. directAdmit unverified.",
+      "url": "https://www.lsuneworleans.edu/admissions/apply-freshman",
       "year": null
     },
     {
@@ -1399,6 +2290,61 @@
       "basis": "Charlotte admits first-years to their chosen major; Computer Science is one of the named 'competitive majors' requiring an above-average academic profile, and applicants not competitive for it but admissible to the university are admitted as Undecided ('Admit, Denied to major of choice'). No CS or College of Computing and Informatics applicant/admit counts are published (CDS 2025-26 C1 is university-wide only: 21,170/27,218 = 0.778; the CCI 'Become a CCI Student' page gives no numbers). Structural argument: a threshold-style competitive major at a high-admit public, and CS is Charlotte's largest bachelor's program (838 CS bachelor's on College Navigator), so selection is moderate. Estimate ~0.8x overall = ~0.62 (plausible range 0.45-0.72), the same ratio used for Tennessee's threshold engineering admission and the Stevens/Drexel direct-admit estimates.",
       "url": "https://admissions.charlotte.edu/apply/first-year-students/application-review/",
       "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 199148,
+      "name": "University of North Carolina at Greensboro",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "UNCG's Selective Admissions Majors page lists the majors that select at first-year entry (BSN Direct Admission, dance, music, acting/musical theatre, interior architecture) and those that select after enrollment; Computer Science is on neither list, so CS has no selection at first-year entry and the overall rate applies. The admission unit is MAJOR only because of those other programs.",
+      "url": "https://admissions.uncg.edu/admissions/first-year-admissions/selective-admissions-majors/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 199218,
+      "name": "University of North Carolina Wilmington",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "UNCW's first-year admissions page states that first-year applicants are not selected based on the major they choose; students do not declare a major until their sophomore year. No CS-specific selection at first-year entry, so the overall rate applies.",
+      "url": "https://uncw.edu/admissions/undergraduate/first-year/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 200280,
+      "name": "University of North Dakota",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "UND's freshman admission page lists one set of university-wide criteria (14 core units, 2.75 GPA recommended, test-optional) and names only Aviation Management and Commercial Aviation as competitive programs selected at entry; Computer Science is not among them. CS rate = overall rate. The UND catalog CS page didn't load, so declaration rules and directAdmit are unconfirmed.",
+      "url": "https://und.edu/admissions/freshmen/apply.html",
+      "year": "Fall 2027"
+    },
+    {
+      "ipedsUnitId": 136172,
+      "name": "University of North Florida",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "UNF School of Computing selective admission happens after enrollment: 'First-time college Students will work with their First-Year Advisor to satisfy the Selective Admission Criteria for their intended computing major, ideally within their first 30 college credits'; for CS the criteria are COP2220 Programming I and MAC2311 Calculus I with C or better. No CS selection at first-year entry, so the overall rate applies; the real filter is this post-enrollment course gate.",
+      "url": "https://www.unf.edu/ccec/computing/selective-admission.html",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 227216,
+      "name": "University of North Texas",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "First-years apply to UNT through the UNT Admissions Office ('All undergraduate students must apply and be admitted through the UNT Admissions Office', College of Engineering undergraduate admissions page). UNT's freshman requirements are university-wide assured-admission criteria (top 30%, 3.25 GPA, etc.) with individual review, and neither page describes a separate selection for Computer Science or Engineering at entry, so the overall rate applies. Tentative: no CS-specific statement either way was found.",
+      "url": "https://engineering.unt.edu/admissions/undergraduate.html",
+      "year": null
     },
     {
       "ipedsUnitId": 152080,
@@ -1456,6 +2402,17 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 217484,
+      "name": "University of Rhode Island",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "URI admits first-years into majors, and some programs select at entry (College of Engineering direct admission vs pre-engineering pathway; Nursing; Pharm.D.; music audition), hence admissionUnit MAJOR. Computer Science is not among them: the first-year page only recommends 4 units of math for Business, Chemistry, Computer Science and Physics applicants. No CS-specific selection or published CS admit counts found, so the overall rate (Fall 2025 C1 20,892/28,021 = 0.746) applies.",
+      "url": "https://web.uri.edu/admission/apply/first-year/",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 233374,
       "name": "University of Richmond",
       "admissionUnit": "UNIVERSITY",
@@ -1489,6 +2446,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 102094,
+      "name": "University of South Alabama",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "South Alabama admits first-years to the university: 3.4+ GPA applicants are automatically admitted and others go through a university review (admissions freshmen page). The School of Computing undergraduate programs page shows no separate CS application or cap, so the CS rate is the overall rate (CDS 2025-26: 94.5%).",
+      "url": "https://www.southalabama.edu/departments/admissions/freshmen.html",
+      "year": null
+    },
+    {
       "ipedsUnitId": 218663,
       "name": "University of South Carolina-Columbia",
       "admissionUnit": "MAJOR",
@@ -1497,6 +2465,17 @@
       "directAdmit": true,
       "basis": "USC weighs choice of major in first-year review and some majors are capacity-limited (hence admissionUnit MAJOR), but the Molinaroli College of Engineering and Computing states that freshmen 'must meet all university admission requirements' and 'may declare any major, including all engineering and computing majors'; no CS-specific cap, extra criteria or published CS admit rate found. A 2.5+ GPA is needed later to stay in or change into the college (after enrollment, not modeled). So the CS rate is the overall rate (Fall 2025 CDS C1 0.5651; in-state 0.7137, out-of-state 0.5166).",
       "url": "https://sc.edu/study/colleges_schools/engineering_and_computing/academics/admissions_and_aid/undergraduate_admissions/index.php",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 219471,
+      "name": "University of South Dakota",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "USD's catalog page for Computer Science (B.A., B.S.), College of Arts & Sciences, lists no admission or entry requirement for the major (only a C-or-better rule for courses counting toward it); first-years admitted under USD's general criteria (GPA 2.6, top 50%, ACT 21/SAT 1070, or Smarter Balanced 3) can declare CS. Overall rate (CDS 2024-25: 0.9878) applies. Catalog read via Chrome.",
+      "url": "https://catalog.usd.edu/preview_program.php?catoid=42&poid=9726",
       "year": null
     },
     {
@@ -1520,6 +2499,17 @@
       "basis": "USC does not publish a Viterbi or CS first-year admit rate (Koppelman Group: 'USC doesn't release a separate acceptance rate from Viterbi'; consultant sites only say CS is below the overall rate). Applicants are admitted into their first-choice major, reviewed with Viterbi. Estimate ~0.65x the overall rate (~10-11%), in line with direct-admit CS at peers such as UT Austin and UW Allen School that run well below their overall rates. Not sourced from counts.",
       "url": "https://www.koppelmangroup.com/blog/2025/12/3/usc-viterbi-engineering-undergrad-admissions-strategy",
       "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 176372,
+      "name": "University of Southern Mississippi",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "USM's freshman admission criteria (3.2 HS GPA with no test, or 2.0 GPA + ACT 18, etc.) are university-wide; the BS Computer Science program page (School of Computing Sciences and Computer Engineering) lists no separate first-year selection or cap. CS rate = overall rate (0.926, CDS 2025-26).",
+      "url": "https://www.usm.edu/undergraduate-programs/computer-science.php",
+      "year": null
     },
     {
       "ipedsUnitId": 221759,
@@ -1555,6 +2545,17 @@
       "year": null
     },
     {
+      "ipedsUnitId": 231174,
+      "name": "University of Vermont",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.73,
+      "directAdmit": true,
+      "basis": "Structural argument; no CS applicant/admit counts found (CDS C1 has no by-major breakout; CEMS and admissions pages give no CS-specific criteria or cap). UVM admits by major (applicants can be admitted to an alternate major), so a first-year can be admitted straight into the CS B.S. in CEMS, but nothing found shows CS is run more selectively than the university. Used the overall CDS 2025-26 C1 rate 18,576/25,434 = 0.73 (plausible range 0.60-0.80). Rejected a third-party (Vaia) '60%' figure: unsourced.",
+      "url": "https://www.uvm.edu/admissions/undergraduate/application-process-and-requirements",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 234076,
       "name": "University of Virginia",
       "admissionUnit": "SCHOOL",
@@ -1579,6 +2580,17 @@
       "outOfStateAdmitRate": 0.0811
     },
     {
+      "ipedsUnitId": 138354,
+      "name": "University of West Florida",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "UWF Regulation 3.001: first-time-in-college admission is to the university on a selective basis (grades, test scores, course pattern); admission 'affords an applicant the ability to enroll as a degree-seeking candidate in pursuit of a baccalaureate degree'. No CS-specific or college-level selection at entry found (CDS C7 notes no program differences). Overall rate = CDS 2025-26 C1 6,090/11,145. catalog.uwf.edu (CS program admission text) was unreachable, so directAdmit is unknown.",
+      "url": "https://uwf.edu/media/university-of-west-florida/offices/trustees/regulations/Reg-3.001-Admission-Standards-for-First-Time-in-College-Student-Applicants.pdf",
+      "year": "Fall 2025"
+    },
+    {
       "ipedsUnitId": 240444,
       "name": "University of Wisconsin-Madison",
       "admissionUnit": "UNIVERSITY",
@@ -1588,6 +2600,39 @@
       "basis": "CS is in the College of Letters & Science with no capped entry; students declare after earning credit for COMP SCI 300 and MATH 222, BC or higher in an intro CS course, and a 2.25 GPA. Declaration is not competitive, so the CS rate is the university admit rate.",
       "url": "https://guide.wisc.edu/undergraduate/letters-science/computer-sciences/computer-sciences-bs/",
       "year": null
+    },
+    {
+      "ipedsUnitId": 240453,
+      "name": "University of Wisconsin-Milwaukee",
+      "admissionUnit": null,
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.78,
+      "directAdmit": null,
+      "basis": "CS BS sits in the College of Engineering & Applied Science (CEAS). A search summary of the UWM catalog CS BS page (https://catalog.uwm.edu/engineering-applied-science/computer-science/computer-science-bs/, unreachable this session, ECONNREFUSED) says CEAS admits new first-years by its own holistic review, with applicants who fall short routed to Pre-Engineering. UWM publishes no CEAS or CS applicant/admit counts. Per the guide, admitting by college is not by itself a reason to estimate a lower rate, so the estimate is the overall CDS 2025-26 C1 rate (15,229/19,465 = 0.7824, rounded 0.78); plausible range 0.65-0.80 if CEAS screens out a share of applicants. Re-check the catalog page to confirm the admission unit.",
+      "url": "https://catalog.uwm.edu/engineering-applied-science/computer-science/computer-science-bs/",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 240727,
+      "name": "University of Wyoming",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": true,
+      "basis": "First-year admission is to the university on GPA (3.00-4.00 assured; 2.50-2.99 admitted with support) and the high school success curriculum; no CS-specific or college-level selection at entry found. CS continuation requires C or better in COSC/MATH/STAT courses (curriculum rules, after enrollment). Overall rate = CDS 2025-26 C1 5,979/6,167.",
+      "url": "https://www.uwyo.edu/admissions/freshman/index.html",
+      "year": "Fall 2025"
+    },
+    {
+      "ipedsUnitId": 230728,
+      "name": "Utah State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "USU CS BS page: 'First-Year students admitted to USU in good standing qualify for admission to this major.' Students start in the pre-professional stage and must complete CS 1400/1410/1440/2410/2420/2610, MATH 1210/3310 with a 2.5 pre-professional GPA to enter the professional program (USU catalog, via search summary) - a filter after enrollment, not at first-year admission. Overall rate = CDS 2025-26 C1 19,562/21,235.",
+      "url": "https://www.usu.edu/degrees-majors/computer-science_bs",
+      "year": "Fall 2025"
     },
     {
       "ipedsUnitId": 221999,
@@ -1689,6 +2734,17 @@
       "year": "Fall 2025"
     },
     {
+      "ipedsUnitId": 172644,
+      "name": "Wayne State University",
+      "admissionUnit": null,
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "No CS-specific selection at first-year entry found. CS BS page (College of Engineering) gives only the university's 'streamlined application process', test-optional, with term deadlines (fall Aug. 1); no GPA/math threshold or cap is published, and central admissions pages name no direct-admit or competitive majors. College of Engineering page notes late applicants may be placed in Liberal Arts as 'undecided' (deadline, not selectivity). Bulletin (bulletins.wayne.edu) unreachable to check division admission criteria. Treated as overall rate.",
+      "url": "https://engineering.wayne.edu/computer-science/academics/bachelor/cs",
+      "year": null
+    },
+    {
       "ipedsUnitId": 168218,
       "name": "Wellesley College",
       "admissionUnit": "UNIVERSITY",
@@ -1708,6 +2764,39 @@
       "directAdmit": false,
       "basis": "Liberal-arts university; CS major offered by the Mathematics & Computer Science department, with no separate admission or cap found on the official department page. Students are admitted to Wesleyan and declare later. (Web search budget was exhausted; classified from official department page only.)",
       "url": "https://www.wesleyan.edu/mathcs/",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 238032,
+      "name": "West Virginia University",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "ESTIMATE",
+      "admitRate": 0.75,
+      "directAdmit": null,
+      "basis": "Computer Science sits in the Statler College of Engineering and Mineral Resources, which admits first-years on published thresholds (2.50 GPA plus 22 ACT Math or 540 SAT Math; test-optional 3.00 GPA); admissible students below them go to WVU's CLASS advising unit rather than being denied. No CS or Statler admit counts are published. The math bar sits at about WVU's enrolled median (CDS 2024-25 C9: SAT Math 490/540/590, ACT Math 18/22/25), so some CS-intending applicants miss it; estimate ~0.75 vs 0.8515 overall (plausible range 0.65-0.85). Whether first-years enter the CS major directly or a general engineering first year was not confirmed, so directAdmit is null.",
+      "url": "https://www.wvu.edu/admissions/undergraduate/how-to-apply/first-time-freshmen/admission-requirements/",
+      "year": "Fall 2027"
+    },
+    {
+      "ipedsUnitId": 172699,
+      "name": "Western Michigan University",
+      "admissionUnit": "MAJOR",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "No CS-specific selection at first-year entry found. CS program page: students complete foundational CS/engineering coursework, then 'Once you successfully complete these requirements, you'll apply to the upper-level professional program' (cap after enrollment, criteria not published there). WMU's competitive first-year programs are Nursing and Aviation Flight Science (deadlines page); CS is not among them. CS rate = overall rate.",
+      "url": "https://wmich.edu/cs/bachelor-computer-science",
+      "year": null
+    },
+    {
+      "ipedsUnitId": 156125,
+      "name": "Wichita State University",
+      "admissionUnit": "UNIVERSITY",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": null,
+      "basis": "WSU's freshman admission page sets one university-wide assured-admission standard (2.25 cumulative GPA OR ACT 21 / SAT 1060, test optional; others reviewed individually) and lists no major- or college-specific entry criteria; CS (BS, College of Engineering) is not capped or selected at first-year entry. Overall Fall 2025 rate 0.7224 (CDS 2025-26 C1: 6,311/8,736). directAdmit left null: a search summary of the catalog says declared engineering students are placed in the College of Engineering in program status, but that page could not be fetched to confirm.",
+      "url": "https://www.wichita.edu/admissions/undergraduate/index.php",
       "year": null
     },
     {
@@ -1742,6 +2831,17 @@
       "basis": "WPI admits first-years to the institute as a whole. Its CS BS page says undecided applicants are welcome to apply and explore before committing, and the catalog's major-designation policy ties the major to completing the distribution requirements and the MQP. No CS cap or separate CS selection was found. directAdmit is null because applicants can list an intended major but there is no confirmed direct admission into a capped CS program.",
       "url": "https://www.wpi.edu/academics/study/computer-science-bs",
       "year": null
+    },
+    {
+      "ipedsUnitId": 206604,
+      "name": "Wright State University-Main Campus",
+      "admissionUnit": "SCHOOL",
+      "sourceClass": "UNIVERSITY",
+      "admitRate": null,
+      "directAdmit": false,
+      "basis": "No CS-specific selection at first-year entry: applicants who meet university requirements are 'admitted to the college and classified as a pre-major' in the College of Engineering and Computer Science; the real filter is the later full-major admission (per the CECS advising criteria: 24 semester hours, 2.25 GPA, C or better in CS 1180, CS 1181 and MTH 2570 or CS 2200 — read via search summary, not the page itself). Overall rate = CDS 2024-25 C1 8,530/8,855.",
+      "url": "https://engineering-computer-science.wright.edu/admission-and-aid/undergraduate-admission",
+      "year": "Fall 2024"
     },
     {
       "ipedsUnitId": 130794,

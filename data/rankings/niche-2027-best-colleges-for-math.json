@@ -743,6 +743,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 207388,
+      "name": "Oklahoma State University-Main Campus",
+      "rank": 128,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 186380,
       "name": "Rutgers University-New Brunswick",
       "rank": 129,
@@ -792,9 +799,37 @@
       "band": null
     },
     {
+      "ipedsUnitId": 100751,
+      "name": "The University of Alabama",
+      "rank": 144,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 190099,
       "name": "Colgate University",
       "rank": 148,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 126818,
+      "name": "Colorado State University-Fort Collins",
+      "rank": 151,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 155399,
+      "name": "Kansas State University",
+      "rank": 152,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 196060,
+      "name": "University at Albany",
+      "rank": 154,
       "tie": false,
       "band": null
     },
@@ -806,6 +841,13 @@
       "band": null
     },
     {
+      "ipedsUnitId": 204857,
+      "name": "Ohio University-Main Campus",
+      "rank": 160,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 195003,
       "name": "Rochester Institute of Technology",
       "rank": 161,
@@ -813,9 +855,23 @@
       "band": null
     },
     {
+      "ipedsUnitId": 176080,
+      "name": "Mississippi State University",
+      "rank": 162,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 221759,
       "name": "University of Tennessee",
       "rank": 165,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 122409,
+      "name": "San Diego State University",
+      "rank": 170,
       "tie": false,
       "band": null
     },
@@ -834,9 +890,37 @@
       "band": null
     },
     {
+      "ipedsUnitId": 172644,
+      "name": "Wayne State University",
+      "rank": 176,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 151351,
       "name": "Indiana University Bloomington",
       "rank": 181,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 228459,
+      "name": "Texas State University",
+      "rank": 183,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 209807,
+      "name": "Portland State University",
+      "rank": 184,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 227216,
+      "name": "University of North Texas",
+      "rank": 187,
       "tie": false,
       "band": null
     },
@@ -848,9 +932,44 @@
       "band": null
     },
     {
+      "ipedsUnitId": 227368,
+      "name": "The University of Texas Rio Grande Valley",
+      "rank": 190,
+      "tie": false,
+      "band": null
+    },
+    {
       "ipedsUnitId": 239105,
       "name": "Marquette University",
       "rank": 193,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 229027,
+      "name": "The University of Texas at San Antonio",
+      "rank": 196,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 240727,
+      "name": "University of Wyoming",
+      "rank": 198,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 122755,
+      "name": "San Jose State University",
+      "rank": 199,
+      "tie": false,
+      "band": null
+    },
+    {
+      "ipedsUnitId": 100706,
+      "name": "University of Alabama in Huntsville",
+      "rank": 200,
       "tie": false,
       "band": null
     }
